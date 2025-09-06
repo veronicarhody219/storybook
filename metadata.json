@@ -1,0 +1,5 @@
+{
+  "name": "AI Storybook Generator",
+  "description": "An application that automatically generates a beautiful storybook with text and images using prompts from a public Google Sheet. Simply provide the URL to your sheet and let the AI bring your story to life.",
+  "requestFramePermissions": []
+}
